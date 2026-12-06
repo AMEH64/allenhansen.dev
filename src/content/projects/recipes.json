@@ -1,0 +1,10 @@
+{
+  "name": "Recipes",
+  "url": "https://recipes.allenhansen.dev",
+  "tagline": "Recipes I've saved from other people's cooking videos, each credited to the cook who made it. Pick a batch size and the amounts scale to match.",
+  "status": "active",
+  "started": "2026-11",
+  "stack": ["Astro", "Cloudflare Workers"],
+  "mark": "R",
+  "order": 2
+}
